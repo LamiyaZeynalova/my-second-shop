@@ -1,0 +1,10 @@
+@use "./base";
+
+//componenets
+@use "./components/header";
+@use "./components/product-card";
+
+//pages
+@use "./pages/home";
+@use "./pages/shop";
+@use "./pages/shop-details";
